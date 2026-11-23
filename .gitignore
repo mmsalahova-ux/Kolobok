@@ -1,0 +1,8 @@
+node_modules
+dist
+.claude
+raw/candidates
+raw/_*
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
