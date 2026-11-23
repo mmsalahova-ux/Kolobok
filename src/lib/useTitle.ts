@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { typographPlain } from './typograph';
 
 const BASE = 'Kolobok';
-const HOME = 'Kolobok — книги, в которые хочется войти';
+const HOME = 'Kolobok — познай волшебный мир';
 
 /** Sets the document title (plain text, no non-breaking spaces). */
 export function useTitle(title: string) {

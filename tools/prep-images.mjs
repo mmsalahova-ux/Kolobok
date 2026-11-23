@@ -4,7 +4,7 @@ import { mkdirSync } from 'node:fs';
 mkdirSync('src/assets/img', { recursive: true });
 
 const art = { 3: 'alice', 4: 'rabbit', 5: 'ring', 6: 'potter', 7: 'narnia', 8: 'andersen', 9: 'russian', 10: 'nutcracker', 11: 'frog' };
-const PAPER = [243, 226, 196]; // the one paper colour of the whole site (#F3E2C4)
+const PAPER = [246, 227, 220]; // the one paper colour of the whole site (#F6E3DC, powder pink)
 for (const [n, name] of Object.entries(art)) {
   const img = sharp(`raw/${n}.webp`);
   const m = await img.metadata();

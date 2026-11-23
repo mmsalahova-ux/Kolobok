@@ -1,10 +1,10 @@
 /* ===== Tokens ===== */
 :root {
-  --paper: #f3e2c4;
-  --paper-ui: #f3e2c4;
-  --paper-2: #ead5b2;
-  --paper-3: #e0cda6;
-  --field: #fbf5e6;
+  --paper: #f6e3dc;
+  --paper-ui: #f6e3dc;
+  --paper-2: #ebd0c6;
+  --paper-3: #e0c1b5;
+  --field: #fdf3ee;
   --ink: #0f0f0f;
   --ink-2: #3f3f3f;
   --line: rgba(0, 0, 0, 0.16);
@@ -28,7 +28,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scrollbar-color: #b9a27c var(--paper); scroll-padding-top: calc(var(--header-h) + 16px); }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: #c9a79b var(--paper); scroll-padding-top: calc(var(--header-h) + 16px); }
 body {
   margin: 0;
   background: var(--paper);
@@ -169,7 +169,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .ring__canvas.is-live { opacity: 1; }
 
 /* World band & finale */
-.worldband { background: #f7e3c6; padding-block: clamp(48px, 7vw, 88px); }
+.worldband { background: #f6e3dc; padding-block: clamp(48px, 7vw, 88px); }
 .worldband__in { display: grid; gap: 16px; justify-items: start; }
 .worldband__title { font-size: clamp(2.4rem, 5vw, 4.2rem); }
 .worldband__lead { font-size: 1.1875rem; color: var(--ink-2); max-width: 44ch; }
@@ -177,7 +177,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chip { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border: 1.5px solid var(--ink-2); border-radius: 999px; font-weight: 600; text-decoration: none; transition: background-color 0.2s, color 0.2s, transform 0.15s var(--ease); }
 .chip:hover { background: var(--blue); border-color: var(--blue); color: var(--ink); }
 .chip:active { transform: scale(0.97); }
-.finale { background: linear-gradient(#f4e8da, #f1dfbe 260px); overflow: hidden; padding-block: clamp(32px, 5vw, 72px); }
+.finale { background: linear-gradient(#f6e3dc, #f6e3dc 260px); overflow: hidden; padding-block: clamp(32px, 5vw, 72px); }
 .finale__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; }
 .finale__text { display: grid; gap: 22px; justify-items: start; }
 .finale__text .chapter__lead { max-width: 34ch; }
@@ -646,3 +646,83 @@ button:focus:not(:focus-visible), a:focus:not(:focus-visible) { outline: none; }
 .chips li:last-child { grid-column: auto / span 2; justify-self: start; padding: 0 0 0 18px; margin: 0; }
 @media (max-width: 640px) { .chips li:last-child { grid-column: auto; } }
 @media (max-width: 640px) { .chips li:last-child { grid-column: 1 / -1; padding-left: 18px; margin-top: 4px; } }
+
+/* ===== Round 12 ===== */
+.header { background: rgba(246, 222, 214, 0.5); -webkit-backdrop-filter: blur(40px) saturate(1.6); backdrop-filter: blur(40px) saturate(1.6); }
+.header__tools .icon-btn svg, .catalog__tool svg { opacity: 0.7; }
+/* icon buttons: a light-blue pad on press, no ring */
+.icon-btn:hover { background: transparent; }
+@media (hover: hover) { .icon-btn:hover { background: rgba(167, 197, 222, 0.5); } }
+.icon-btn:active, .icon-btn:focus-visible { background: rgba(167, 197, 222, 0.6); outline: none; }
+.icon-btn:focus:not(:focus-visible) { background: transparent; }
+
+/* ===== Round 13: phone hero with the picture on the right and the text on the left ===== */
+@media (max-width: 820px) {
+  .hero .chapter__stage { display: grid; flex-direction: initial; }
+  .hero .chapter__art { grid-area: 1 / 1; width: 100%; justify-self: end; aspect-ratio: 1 / 1; z-index: -1; }
+  .hero .chapter__text { grid-area: 1 / 1; align-self: center; width: 42%; padding: 0 0 0 var(--gutter); gap: 14px; }
+  .hero .chapter__text > * { max-width: 100%; }
+  .hero__title { font-size: clamp(1.45rem, 6.6vw, 2.1rem); line-height: 1.08; }
+  .hero__lead { font-size: 0.875rem; line-height: 1.4; }
+  .hero__actions { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .hero .btn--lg { min-height: 42px; padding: 0 14px; font-size: 0.9375rem; }
+  .hero .link-arrow { font-size: 0.875rem; }
+}
+@media (max-width: 820px) {
+  .hero .chapter__text { justify-self: start; margin-inline: 0; width: 41%; max-width: none; padding-right: 0; }
+  .hero__title { font-size: clamp(1.35rem, 6.2vw, 2rem); }
+  .hero .btn--lg { padding: 0 12px; font-size: 0.875rem; gap: 6px; }
+  .hero .btn--lg svg { width: 16px; height: 16px; }
+}
+
+/* ===== Round 14: phone "where to go" block with the picture on the right ===== */
+@media (max-width: 820px) {
+  #pick .chapter__stage { display: grid; flex-direction: initial; }
+  #pick .chapter__art { grid-area: 1 / 1; width: 100%; justify-self: end; aspect-ratio: 1 / 1; z-index: -1; }
+  #pick .chapter__text { grid-area: 1 / 1; align-self: center; justify-self: start; margin-inline: 0; width: 54%; max-width: none; padding: 0 0 0 var(--gutter); gap: 12px; }
+  #pick .chapter__text > * { max-width: 100%; }
+  #pick .chapter__title { font-size: clamp(1.4rem, 6.4vw, 2rem); line-height: 1.08; }
+  #pick .chapter__lead { font-size: 0.875rem; }
+  #pick .pick { width: 100%; margin-top: 0; }
+  #pick .pick a { font-size: 0.9375rem; line-height: 1.2; padding: 9px 0; }
+  #pick .link-arrow { font-size: 0.875rem; }
+  #pick { padding-bottom: 40px; }
+}
+
+/* ===== Round 15 ===== */
+@media (max-width: 820px) {
+  /* the list rules stop short of the picture */
+  #pick .pick a { border-bottom: 0; background: linear-gradient(var(--line), var(--line)) left bottom / 76% 1px no-repeat; }
+  /* ring on the right, text on the left */
+  .ring .chapter__stage { display: grid; flex-direction: initial; min-height: 0; }
+  .ring__scene { grid-area: 1 / 1; width: 68%; justify-self: end; max-height: none; aspect-ratio: 1 / 1; z-index: 0; }
+  .ring__stage { width: 100%; }
+  .ring .chapter__text { grid-area: 1 / 1; align-self: center; justify-self: start; margin-inline: 0; width: 38%; max-width: none; padding: 0 0 0 var(--gutter); gap: 12px; position: relative; z-index: 1; }
+  .ring .chapter__text > * { max-width: 100%; }
+  .ring .chapter__title { font-size: clamp(1.3rem, 5.9vw, 1.8rem); line-height: 1.08; }
+  .ring .chapter__lead { font-size: 0.8125rem; line-height: 1.4; }
+  .ring .btn { min-height: 40px; padding: 0 12px; font-size: 0.875rem; gap: 6px; }
+}
+
+/* ===== Round 16: full-size buttons below the picture on phones ===== */
+.hero__actions--below, .ring__cta--below { display: none; }
+@media (max-width: 820px) {
+  .hero__actions--in, .ring__cta--in { display: none !important; }
+  .hero .hero__actions--below { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding-top: 8px; }
+  .hero .hero__actions--below .btn--lg { min-height: 52px; padding: 0 26px; font-size: 1.0625rem; gap: 10px; white-space: nowrap; }
+  .hero .hero__actions--below .btn--lg svg { width: 20px; height: 20px; }
+  .hero .hero__actions--below .link-arrow { font-size: 1rem; white-space: nowrap; }
+  .ring .ring__cta--below { display: block; padding-top: 4px; padding-bottom: 8px; }
+  .ring .ring__cta--below .btn { min-height: 52px; padding: 0 26px; font-size: 1.0625rem; white-space: nowrap; }
+}
+
+/* ===== Round 17 ===== */
+@media (max-width: 820px) {
+  .hero .chapter__text { align-self: start; padding-top: 22px; }
+  #pick .pick a span { text-wrap: balance; }
+  .ring__scene { width: 64%; }
+  .ring .ring__cta--below { padding-top: 32px; padding-bottom: 12px; }
+  .ring .chapter__strip { padding-top: 36px; }
+}
+@media (max-width: 820px) { .hero .chapter__text { padding-top: 58px; } }
+@media (max-width: 820px) { .hero .chapter__text { padding-top: 88px; } }

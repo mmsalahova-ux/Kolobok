@@ -61,11 +61,17 @@ export function RingChapter() {
         <div className="chapter__text wrap">
           <h2 id="tolkien-title" className="chapter__title chapter__reveal">{col.title}</h2>
           <Lines className="chapter__lead chapter__reveal" lines={col.lines} />
-          <Link to="/collections/tolkien" className="btn btn--primary chapter__reveal">
+          <Link to="/collections/tolkien" className="btn btn--primary chapter__reveal ring__cta--in">
             {copy.chapter.open}
             <ArrowIcon size={18} />
           </Link>
         </div>
+      </div>
+      <div className="ring__cta--below wrap">
+        <Link to="/collections/tolkien" className="btn btn--primary">
+          {copy.chapter.open}
+          <ArrowIcon size={18} />
+        </Link>
       </div>
       <div className="chapter__strip wrap">
         <p className="chapter__count">{all.length} {pl(all.length, 'книга', 'книги', 'книг')} {copy.chapter.books}</p>

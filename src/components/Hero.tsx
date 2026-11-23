@@ -26,7 +26,7 @@ export function Hero() {
   const words = copy.hero.title.split(' ');
 
   return (
-    <section ref={root} className="hero chapter" id="top" aria-labelledby="hero-title" style={{ '--paper': '#F3E2C4', '--m-w': '135%', '--m-ml': '-35%' } as React.CSSProperties}>
+    <section ref={root} className="hero chapter" id="top" aria-labelledby="hero-title" style={{ '--paper': '#F6E3DC', '--m-w': '135%', '--m-ml': '-35%' } as React.CSSProperties}>
       <div className="chapter__stage">
         <div className="chapter__art hero__art">
           <img src={a.src} srcSet={`${a.sm} 900w, ${a.src} 1800w`} sizes="(min-width: 820px) 62vw, 135vw" alt={a.alt} width={2000} height={2000} fetchPriority="high" decoding="async" />
@@ -41,7 +41,7 @@ export function Hero() {
             ))}
           </h1>
           <p className="hero__lead">{copy.hero.lead}</p>
-          <div className="hero__actions">
+          <div className="hero__actions hero__actions--in">
             <Link to="/catalog" className="btn btn--primary btn--lg">
               {copy.hero.cta}
               <ArrowIcon width={20} height={20} />
@@ -49,6 +49,13 @@ export function Hero() {
             <Link to="/collections/world" className="link-arrow">{copy.hero.more}</Link>
           </div>
         </div>
+      </div>
+      <div className="hero__actions hero__actions--below wrap">
+        <Link to="/catalog" className="btn btn--primary btn--lg">
+          {copy.hero.cta}
+          <ArrowIcon width={20} height={20} />
+        </Link>
+        <Link to="/collections/world" className="link-arrow">{copy.hero.more}</Link>
       </div>
     </section>
   );

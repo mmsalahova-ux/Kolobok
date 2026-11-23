@@ -6,3 +6,4 @@ raw/_*
 *.log
 .DS_Store
 tsconfig.tsbuildinfo
+dist-share

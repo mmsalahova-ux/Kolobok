@@ -51,7 +51,7 @@ const raw: Collection[] = [
     title: 'Английская детская литература',
     lines: ['Алиса, Гарри Поттер, Нарния, Властелин колец', 'и другие книги, с которых начинаются сказочные миры'],
     art: 'alice',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     includes: ['alice', 'potter', 'narnia', 'tolkien', 'english-other'],
     covers: [{ bg: '#6F86A3', ...light }, { bg: '#7A2433', ink: '#F3DFA8', gold: '#E6C26A' }, { bg: '#2F5A3E', ink: '#F3DFA8', gold: '#E6C26A' }],
   },
@@ -60,7 +60,7 @@ const raw: Collection[] = [
     title: 'Алиса в Стране чудес',
     lines: ['Кролик с часами, чаепитие без конца и страна, где всё наоборот', 'Две книги Льюиса Кэрролла'],
     art: 'alice',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#6F86A3', ...light }, { bg: '#7C8A63', ...light }],
   },
   {
@@ -68,7 +68,7 @@ const raw: Collection[] = [
     title: 'Гарри Поттер',
     lines: ['Семь книг о школе волшебства, дружбе и выборе', 'Вся серия на одной полке'],
     art: 'potter',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [
       { bg: '#7A2433', ink: '#F3DFA8', gold: '#E6C26A' },
       { bg: '#2F5A3E', ink: '#F3DFA8', gold: '#E6C26A' },
@@ -84,7 +84,7 @@ const raw: Collection[] = [
     title: 'Хроники Нарнии',
     lines: ['Семь повестей о волшебной стране', 'В неё ведёт дверь старого платяного шкафа'],
     art: 'narnia',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#3B5677', ...light }, { bg: '#44603F', ...light }, { bg: '#7C858B', ...light }],
   },
   {
@@ -101,7 +101,7 @@ const raw: Collection[] = [
     title: 'Другие английские книги',
     lines: ['Винни-Пух, Питер Пэн, Мэри Поппинс и другие герои'],
     art: 'rabbit',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#B2652A', ...light }, { bg: '#5C7391', ...light }, { bg: '#6E7F5B', ...light }, { bg: '#8A4B5E', ...light }],
   },
   {
@@ -109,7 +109,7 @@ const raw: Collection[] = [
     title: 'Сказки Андерсена',
     lines: ['Дюймовочка, Снежная королева, Русалочка', 'И другие сказки датского сказочника'],
     art: 'andersen',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#5C7391', ...light }],
   },
   {
@@ -117,7 +117,7 @@ const raw: Collection[] = [
     title: 'Русские сказки',
     lines: ['Колобок, Царевна-лягушка, Морозко', 'И другие сказки русского народа в одном сборнике'],
     art: 'russian',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#B2352A', ink: '#FFF2D8', gold: '#F1C95E' }],
   },
   {
@@ -125,7 +125,7 @@ const raw: Collection[] = [
     title: 'Щелкунчик',
     lines: ['Рождественская история Гофмана', 'О девочке, деревянном солдатике и Мышином короле'],
     art: 'nutcracker',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#6B2230', ink: '#F3DFA8', gold: '#E6C26A' }],
   },
   {
@@ -133,7 +133,7 @@ const raw: Collection[] = [
     title: 'Русская литература',
     lines: ['Пушкин, Крылов, Чуковский, Носов, Бажов', 'Книги, на которых выросли поколения'],
     art: 'russian',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#7A2433', ink: '#FFF2D8', gold: '#F1C95E' }, { bg: '#C27A2C', ink: '#FFFFFF', gold: '#FFE08F' }, { bg: '#44603F', ink: '#FFF2D8', gold: '#F1C95E' }, { bg: '#2E4A6B', ink: '#FFF2D8', gold: '#F1C95E' }],
   },
   {
@@ -141,7 +141,7 @@ const raw: Collection[] = [
     title: 'Народные сказки мира',
     lines: ['Азербайджанские и кавказские, японские и арабские', 'Сказки Гримм, Перро и Гауфа'],
     art: 'frog',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#6E7F5B', ...light }, { bg: '#8A4B5E', ...light }, { bg: '#2E5A6B', ...light }, { bg: '#A9731F', ...light }],
   },
   {
@@ -149,7 +149,7 @@ const raw: Collection[] = [
     title: 'Сказки со всего света',
     lines: ['Погрузитесь в культуру и историю разных стран'],
     art: 'frog',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     includes: ['andersen', 'russian', 'nutcracker', 'tales'],
     covers: [{ bg: '#6E7F5B', ...light }, { bg: '#8A4B5E', ...light }],
   },
@@ -158,7 +158,7 @@ const raw: Collection[] = [
     title: 'Детская классика других стран',
     lines: ['Дон Кихот, Маленький принц, Карлсон, Том Сойер', 'Книги, которые читают во всём мире'],
     art: 'rabbit',
-    paper: '#F3E2C4',
+    paper: '#F6E3DC',
     covers: [{ bg: '#2E4A6B', ...light }, { bg: '#7A2433', ...light }, { bg: '#44603F', ...light }, { bg: '#B2652A', ...light }, { bg: '#5A2E6B', ...light }],
   },
 ];

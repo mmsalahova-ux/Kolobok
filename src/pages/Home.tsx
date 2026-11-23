@@ -12,12 +12,12 @@ import { gsap, useGSAP, MOTION_OK } from '../lib/gsap';
 import { pl } from '../lib/tg';
 import { useTitle } from '../lib/useTitle';
 
-const pickCollection: Collection = { id: 'pick', title: copy.pick.title, lines: copy.pick.lines, art: 'rabbit', paper: '#F3E2C4', covers: [] };
+const pickCollection: Collection = { id: 'pick', title: copy.pick.title, lines: copy.pick.lines, art: 'rabbit', paper: '#F6E3DC', covers: [] };
 
 
 function Pick() {
   return (
-    <Chapter collection={pickCollection} strip={false} crop={{ w: 130, ml: -30 }} id="pick" prevPaper="#F3E2C4">
+    <Chapter collection={pickCollection} strip={false} crop={{ w: 130, ml: -30 }} id="pick" prevPaper="#F6E3DC">
       <ul className="pick chapter__reveal">
         {MENU_IDS.map((id) => {
           const c = byId(id)!;
@@ -95,8 +95,8 @@ export default function Home() {
     <>
       <Hero />
       <Pick />
-      <Chapter collection={get('potter')} prevPaper="#F2E0C2" crop={{ w: 135, ml: -35 }} />
-      <Chapter collection={get('narnia')} prevPaper="#EBD1B0" variant="wipe" crop={{ w: 120, ml: -20 }} />
+      <Chapter collection={get('potter')} prevPaper="#F6E3DC" crop={{ w: 135, ml: -35 }} />
+      <Chapter collection={get('narnia')} prevPaper="#F6E3DC" variant="wipe" crop={{ w: 120, ml: -20 }} />
       <RingChapter />
       <WorldBand />
       <Chapter collection={get('andersen')} strip={false} crop={{ w: 130, ml: -30 }} />
